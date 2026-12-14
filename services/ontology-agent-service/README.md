@@ -4,7 +4,7 @@ Knowledge Graph and Autonomous AI Investigation Agent service. Integrates struct
 
 ## Architecture and Responsibilities
 
-- **Crime Knowledge Graph**: Manages directional entity triples (`PersonOfInterest`, `CrimeIncident`, `SurveillanceSensor`, `SyndicateNetwork`, `WeaponSystem`).
+- **Crime Knowledge Graph**: Manages directional entity triples (`PersonOfInterest`, `CrimeIncident`, `IntelligenceSource`, `SyndicateNetwork`, `WeaponSystem`).
 - **Graph Traversal Engine**: Executes multi-hop relationship lookups and proximity clustering using NetworkX.
 - **Agentic AI Investigator**: Prompts local OpenAI-compatible LLM endpoints with graph contexts, producing formatted tactical briefings with zero hallucinations.
 
@@ -49,7 +49,7 @@ flowchart TD
 - Entities:
   - `PersonOfInterest`: Suspect identifiers, aliases, biometric signatures.
   - `CrimeIncident`: Incident reports, severity tiers, timestamps.
-  - `SurveillanceSensor`: Fixed CCTV optical posts, coverage angles.
+  - `IntelligenceSource`: Autonomous news feeds, web scrapers, CAD dispatchers, and text parsers.
   - `SyndicateNetwork`: Organized crime collectives, specialties.
 - Relational Predicates:
   - `INVOLVED_IN`, `LOCATED_IN`, `MONITORS_SECTOR`, `CAPTURED_TARGET`, `AFFILIATED_WITH`, `UTILIZED_WEAPON`.
