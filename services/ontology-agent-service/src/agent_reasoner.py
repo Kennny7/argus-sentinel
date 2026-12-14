@@ -25,10 +25,10 @@ class AutonomousCrimeAgent:
         rel_summary = ", ".join([f"{c.get('predicate')} -> {c.get('target', c.get('source'))}" for c in connections.get("connections", [])])
         
         prompt = f"""You are the ARGUS Sentinel AI Tactical Investigation Agent.
-Analyze the following suspect reconnaissance profile and knowledge graph connections:
+Analyze the following threat intelligence profile and knowledge graph connections:
 - Subject ID: {subject_id}
 - Active Urban Sector: {sector}
-- Graph Knowledge Triples: {rel_summary or 'Direct surveillance lock confirmed in Sector'}
+- Graph Knowledge Triples: {rel_summary or 'OSINT and regional dispatch correlation confirmed in Sector'}
 
 Generate a structured tactical briefing with:
 1. Threat assessment and syndicate affiliation.
@@ -63,8 +63,8 @@ Respond concisely and authoritatively. Do not use any emojis.
             # Deterministic, rich synthetic tactical reasoning
             llm_output = (
                 f"Subject {subject_id} shows verified association with DarkFiber Syndicate and BlackWave Logistics. "
-                f"Multi-spectral surveillance corroborates physical presence in {sector} adjacent to critical infrastructure nodes. "
-                "Recommendation: Implement continuous sensor tracking, lock transit egress points, and mobilize tactical intercept teams."
+                f"OSINT news correlation and regional dispatch telemetry indicate elevated activity in {sector} adjacent to critical infrastructure nodes. "
+                "Recommendation: Increase regional patrol density, monitor transit egress corridors, and audit flagged financial/logistics relays."
             )
 
         return {
@@ -75,9 +75,9 @@ Respond concisely and authoritatively. Do not use any emojis.
             "knowledge_graph_links": connections.get("connection_count", 0),
             "intelligence_analysis": llm_output,
             "recommended_actions": [
-                f"Lock optical tracking on camera CAM-{sector[:3].upper()}-01",
-                "Deploy quick reaction tactical patrol to sector perimeter",
-                "Flag financial ledger and communications gateways for real-time interception"
+                f"Elevate regional alert posture and scraper monitoring for {sector}",
+                "Deploy quick reaction tactical patrol to sector transit perimeter",
+                "Flag financial ledger and communications gateways for real-time audit"
             ],
             "agent_confidence_score": 0.942,
             "reasoning_model": settings.LLM_MODEL
