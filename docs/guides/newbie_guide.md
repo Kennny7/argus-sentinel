@@ -1,27 +1,27 @@
 # ARGUS Sentinel - Newbie Quickstart Guide
 
-A comprehensive, zero-assumption tutorial designed for newcomers, operators, and junior engineers to install, configure, and operate the ARGUS Sentinel platform on their local machine.
+A comprehensive, zero-assumption tutorial designed for newcomers, analysts, and junior engineers to install, configure, and operate the ARGUS Sentinel platform locally.
 
 ## Table of Contents
 1. What is ARGUS Sentinel?
 2. System Requirements
 3. Step 1: Install Software Prerequisites
-4. Step 2: Clone and Configure Environment
+4. Step 2: Configure Environment
 5. Step 3: Run the Entire System with Docker (Easiest)
 6. Step 4: Run Microservices Individually with uv
-7. Step 5: How to Use the Tactical Command Center
+7. Step 5: How to Use the Regional Command Center
 8. Common Troubleshooting and FAQ
 
 ---
 
 ## 1. What is ARGUS Sentinel?
 
-ARGUS Sentinel is an autonomous reconnaissance and predictive intelligence platform designed for municipal crime monitoring. It takes information from police dispatches, street cameras, and sensor networks to:
-- Predict how severe a reported crime is before officers arrive on the scene.
-- Locate crime hotspots on an interactive tactical map.
-- Detect suspects on surveillance feeds, match them against an intelligence database without null values, and reconstruct 3D facial wireframe profiles.
-- Keep a human in the loop (HITL) so an operator always has the final say on biometric matches.
-- Run autonomous AI investigation reports using locally hosted language models with zero paid cloud services.
+ARGUS Sentinel is an open-source regional crime intelligence and predictive analytics platform. It processes text reports, police dispatches, and scraped internet news articles to:
+- Display current crime rates and severity hotspots across urban regions on an interactive map.
+- Forecast future crime rates per region using a Recurrent Neural Network (RNN) time-series model.
+- Automatically scrape crime news from RSS feeds or web URLs and extract structured crime data with NLP.
+- Keep a human in the loop (HITL) so an operator reviews flagged intelligence records and maintains an audit trail.
+- Run autonomous AI investigation reports using locally hosted language models and a NetworkX knowledge graph.
 
 ---
 
@@ -67,12 +67,12 @@ uv --version
 
 ---
 
-## 4. Step 2: Clone and Configure Environment
+## 4. Step 2: Configure Environment
 
 Open your terminal or PowerShell and navigate to the project root:
 
 ```bash
-cd Azure-RealTime-Crime-Predictive-Analytics-System
+cd argus-sentinel
 ```
 
 Copy the example configuration to create your active `.env` file:
@@ -85,8 +85,6 @@ Copy-Item .env.example .env
 cp .env.example .env
 ```
 
-The system is pre-configured with default local addresses and realistic intelligence datasets.
-
 ---
 
 ## 5. Step 3: Run the Entire System with Docker (Easiest Method)
@@ -97,13 +95,13 @@ If you have Docker Desktop running, you can start all 6 microservices and messag
 docker-compose up --build
 ```
 
-Wait until you see the log messages stabilize. Once running, open your web browser and navigate to:
+Once running, open your web browser and navigate to:
 
-- **Tactical Command Center Dashboard**: `http://localhost:3000`
+- **Regional Command Center Dashboard**: `http://localhost:3000`
 - **Central API Gateway Swagger UI**: `http://localhost:8000/docs`
-- **Crime Prediction Swagger UI**: `http://localhost:8001/docs`
-- **Surveillance Recon Swagger UI**: `http://localhost:8002/docs`
-- **Stream Ingestion Swagger UI**: `http://localhost:8003/docs`
+- **Crime Prediction & RNN Swagger UI**: `http://localhost:8001/docs`
+- **Intelligence & HITL Swagger UI**: `http://localhost:8002/docs`
+- **News Scraper & Stream Ingestion Swagger UI**: `http://localhost:8003/docs`
 - **Ontology Agent Swagger UI**: `http://localhost:8004/docs`
 
 To stop the system at any time, press `CTRL + C` in your terminal, or run:
@@ -115,9 +113,7 @@ docker-compose down
 
 ## 6. Step 4: Run Microservices Individually with uv
 
-If you want to run services without Docker, or want to modify the code in real-time:
-
-### Terminal 1: Crime Prediction Service
+### Terminal 1: Crime Prediction & RNN Service
 ```bash
 cd services/crime-prediction-service
 uv venv
@@ -125,15 +121,15 @@ uv pip install -r pyproject.toml
 python -m uvicorn src.main:app --port 8001 --reload
 ```
 
-### Terminal 2: Surveillance Reconnaissance Service
+### Terminal 2: Intelligence & HITL Service
 ```bash
-cd services/surveillance-recon-service
+cd services/intelligence-hitl-service
 uv venv
 uv pip install -r pyproject.toml
 python -m uvicorn src.main:app --port 8002 --reload
 ```
 
-### Terminal 3: Stream Ingestion Service
+### Terminal 3: News Scraper & Stream Ingestion Service
 ```bash
 cd services/stream-ingestion-service
 uv venv
@@ -169,36 +165,29 @@ Now open `http://localhost:3000` in your web browser.
 
 ---
 
-## 7. Step 5: How to Use the Tactical Command Center
+## 7. Step 5: How to Use the Regional Command Center
 
 <details>
 <summary>Click to Expand User Interface Instructions</summary>
 
-### 1. Tactical Grid Map
-- View all municipal sectors and real-time incident pins.
-- Critical incidents glow red, High incidents are amber, and Medium/Low are cyan/green.
-- Click any card in the right sidebar to pan and zoom directly to the incident location.
-- Use the **Test Ingestion Simulator** at the bottom of the sidebar to inject custom incident reports and watch them appear live on the map.
+### 1. Regional Crime Map (Multi-Mode)
+- **Live Incidents**: View incident markers color-coded by severity tier.
+- **Current Crime Rates**: View regional circles sized by current crime rate per 10k and mean severity.
+- **RNN Future Forecast**: Switch between `Elman RNN`, `RNN + Hybrid`, and `Moving Avg` models across 7, 14, or 30-day horizons to see projected future crime rates and trend directions.
+- Use the **Dispatch Simulator** at the bottom of the sidebar to inject custom incident reports live.
 
-### 2. CCTV Recon Matrix
-- Replicates live street surveillance feeds.
-- The green tracking reticle follows moving subjects, and a scanning line analyzes biometric traits.
-- The linked profile card shows verified records, technical traits, and social media handles.
-- Click **[VERIFY]** to open the Human-in-the-Loop review dialog.
+### 2. News & Text Scraper
+- Choose from 4 modes: **Auto RSS News Scraper**, **Target Site URL Scraper**, **Raw Text / Blotter NLP**, or **OSINT Threat Actor Dossiers**.
+- Click **[RUN SCRAPER / ANALYZER]** to fetch and parse crime reports, then click **[INGEST TO MAP]** to add an extracted incident directly onto the live map.
 
-### 3. 3D Facial Mesh Recon
-- Select any enrolled suspect from the dropdown.
-- Adjust pitch, yaw, and roll sliders to rotate the 3D cranial landmark wireframe in real-time.
-- Click **[SAVE 3D PROFILE TO DATABASE]** to persist the calculated topology.
+### 3. 3D Topology Recon
+- Select an entity profile and adjust pitch, yaw, and roll sliders to inspect the 3D spatial risk terrain and network topology.
 
 ### 4. HITL Verification Queue
-- Shows detections awaiting human operator review.
-- Review suspect photo crop, match confidence, and camera timestamp.
-- Click **[AUDIT & VERIFY]** to accept, reject, or escalate the identification with audit notes.
+- Review flagged intelligence correlations and click **[AUDIT & VERIFY]** to approve, reject, or escalate with audit notes.
 
 ### 5. AI Agent Investigation
-- Select a suspect and sector.
-- Click **[EXECUTE AUTONOMOUS INVESTIGATION]**. The agent traverses the knowledge graph and queries your local LLM to generate an actionable intelligence report.
+- Select a suspect and sector, then click **[EXECUTE AUTONOMOUS INVESTIGATION]** to generate an intelligence report.
 </details>
 
 ---
