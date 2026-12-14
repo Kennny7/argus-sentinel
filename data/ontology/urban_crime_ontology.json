@@ -1,10 +1,10 @@
 {
   "ontology_name": "ARGUS Urban Crime & Threat Ontology",
-  "version": "2.4.0",
+  "version": "3.0.0",
   "classes": [
     "PersonOfInterest",
     "CrimeIncident",
-    "SurveillanceSensor",
+    "IntelligenceSource",
     "WeaponSystem",
     "UrbanSector",
     "SyndicateNetwork",
@@ -22,13 +22,13 @@
       "object": "UrbanSector"
     },
     {
-      "subject": "SurveillanceSensor",
+      "subject": "IntelligenceSource",
       "predicate": "MONITORS_SECTOR",
       "object": "UrbanSector"
     },
     {
-      "subject": "SurveillanceSensor",
-      "predicate": "CAPTURED_TARGET",
+      "subject": "IntelligenceSource",
+      "predicate": "EXTRACTED_ENTITY",
       "object": "PersonOfInterest"
     },
     {
@@ -59,8 +59,8 @@
       "object": "DarkFiber Syndicate"
     },
     {
-      "subject": "CAM-SEC-01-04",
-      "predicate": "CAPTURED_TARGET",
+      "subject": "RSS-METRO-CRIME",
+      "predicate": "EXTRACTED_ENTITY",
       "object": "POI-8821"
     },
     {
@@ -79,14 +79,19 @@
       "object": "BlackWave Logistics"
     },
     {
-      "subject": "CAM-SEC-02-01",
-      "predicate": "CAPTURED_TARGET",
+      "subject": "SCRAPER-CIVIC-WIRE",
+      "predicate": "EXTRACTED_ENTITY",
       "object": "POI-9043"
     },
     {
       "subject": "POI-3312",
       "predicate": "AFFILIATED_WITH",
       "object": "BlackWave Logistics"
+    },
+    {
+      "subject": "POI-5520",
+      "predicate": "AFFILIATED_WITH",
+      "object": "Apex Ledger Syndicate"
     },
     {
       "subject": "UNIT-108",
@@ -98,7 +103,7 @@
     {
       "name": "DarkFiber Syndicate",
       "threat_tier": "Critical",
-      "focus": "Critical Cyber & Grid Infiltration"
+      "focus": "Cyber Infrastructure & Grid Intrusion"
     },
     {
       "name": "BlackWave Logistics",
@@ -108,7 +113,7 @@
     {
       "name": "Apex Ledger Syndicate",
       "threat_tier": "High",
-      "focus": "Autonomous Financial Wire Fraud"
+      "focus": "Automated Financial Wire Fraud"
     }
   ]
 }
