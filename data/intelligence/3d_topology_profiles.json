@@ -1,0 +1,2732 @@
+{
+  "POI-8821": {
+    "subject_id": "POI-8821",
+    "full_name": "Marcus Vance",
+    "region_label": "SEC-01 (Downtown Central)",
+    "reconstruction_timestamp": "2026-12-08T12:57:05Z",
+    "topology_node_count": 88,
+    "orientation_angles": {
+      "pitch_deg": -8.5,
+      "yaw_deg": 14.0,
+      "roll_deg": 0.0
+    },
+    "network_centrality": 0.874,
+    "risk_density_index": 0.912,
+    "dispersion_radius_km": 4.8,
+    "topology_hash": "SHA256-POI-8821-3DTOPO",
+    "vertices": [
+      {
+        "node": "primary_entity",
+        "x": 0.0,
+        "y": 0.25,
+        "z": 0.35
+      },
+      {
+        "node": "syndicate_hub",
+        "x": 0.42,
+        "y": 0.45,
+        "z": -0.1
+      },
+      {
+        "node": "sector_anchor",
+        "x": -0.38,
+        "y": 0.15,
+        "z": 0.22
+      },
+      {
+        "node": "news_cluster_alpha",
+        "x": 0.18,
+        "y": -0.32,
+        "z": 0.4
+      },
+      {
+        "node": "news_cluster_beta",
+        "x": -0.25,
+        "y": -0.44,
+        "z": -0.18
+      },
+      {
+        "node": "dispatch_relay",
+        "x": 0.55,
+        "y": -0.12,
+        "z": 0.15
+      },
+      {
+        "node": "osint_source_node",
+        "x": -0.52,
+        "y": 0.48,
+        "z": -0.25
+      },
+      {
+        "node": "terrain_grid_-4_-4",
+        "x": -0.72,
+        "y": -0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_-4_-3",
+        "x": -0.72,
+        "y": -0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-4_-2",
+        "x": -0.72,
+        "y": -0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-4_-1",
+        "x": -0.72,
+        "y": -0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-4_0",
+        "x": -0.72,
+        "y": 0.0,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_-4_1",
+        "x": -0.72,
+        "y": 0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-4_2",
+        "x": -0.72,
+        "y": 0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-4_3",
+        "x": -0.72,
+        "y": 0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-4_4",
+        "x": -0.72,
+        "y": 0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_-3_-4",
+        "x": -0.54,
+        "y": -0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-3_-3",
+        "x": -0.54,
+        "y": -0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_-3_-2",
+        "x": -0.54,
+        "y": -0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-3_-1",
+        "x": -0.54,
+        "y": -0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-3_0",
+        "x": -0.54,
+        "y": 0.0,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_-3_1",
+        "x": -0.54,
+        "y": 0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-3_2",
+        "x": -0.54,
+        "y": 0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-3_3",
+        "x": -0.54,
+        "y": 0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_-3_4",
+        "x": -0.54,
+        "y": 0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-2_-4",
+        "x": -0.36,
+        "y": -0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-2_-3",
+        "x": -0.36,
+        "y": -0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-2_-2",
+        "x": -0.36,
+        "y": -0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_-2_-1",
+        "x": -0.36,
+        "y": -0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-2_0",
+        "x": -0.36,
+        "y": 0.0,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_-2_1",
+        "x": -0.36,
+        "y": 0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-2_2",
+        "x": -0.36,
+        "y": 0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_-2_3",
+        "x": -0.36,
+        "y": 0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-2_4",
+        "x": -0.36,
+        "y": 0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-1_-4",
+        "x": -0.18,
+        "y": -0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-1_-3",
+        "x": -0.18,
+        "y": -0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-1_-2",
+        "x": -0.18,
+        "y": -0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-1_-1",
+        "x": -0.18,
+        "y": -0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_-1_0",
+        "x": -0.18,
+        "y": 0.0,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_-1_1",
+        "x": -0.18,
+        "y": 0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_-1_2",
+        "x": -0.18,
+        "y": 0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-1_3",
+        "x": -0.18,
+        "y": 0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-1_4",
+        "x": -0.18,
+        "y": 0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_0_-4",
+        "x": 0.0,
+        "y": -0.72,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_0_-3",
+        "x": 0.0,
+        "y": -0.54,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_0_-2",
+        "x": 0.0,
+        "y": -0.36,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_0_-1",
+        "x": 0.0,
+        "y": -0.18,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_0_0",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.38
+      },
+      {
+        "node": "terrain_grid_0_1",
+        "x": 0.0,
+        "y": 0.18,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_0_2",
+        "x": 0.0,
+        "y": 0.36,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_0_3",
+        "x": 0.0,
+        "y": 0.54,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_0_4",
+        "x": 0.0,
+        "y": 0.72,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_1_-4",
+        "x": 0.18,
+        "y": -0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_1_-3",
+        "x": 0.18,
+        "y": -0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_1_-2",
+        "x": 0.18,
+        "y": -0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_1_-1",
+        "x": 0.18,
+        "y": -0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_1_0",
+        "x": 0.18,
+        "y": 0.0,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_1_1",
+        "x": 0.18,
+        "y": 0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_1_2",
+        "x": 0.18,
+        "y": 0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_1_3",
+        "x": 0.18,
+        "y": 0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_1_4",
+        "x": 0.18,
+        "y": 0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_2_-4",
+        "x": 0.36,
+        "y": -0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_2_-3",
+        "x": 0.36,
+        "y": -0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_2_-2",
+        "x": 0.36,
+        "y": -0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_2_-1",
+        "x": 0.36,
+        "y": -0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_2_0",
+        "x": 0.36,
+        "y": 0.0,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_2_1",
+        "x": 0.36,
+        "y": 0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_2_2",
+        "x": 0.36,
+        "y": 0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_2_3",
+        "x": 0.36,
+        "y": 0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_2_4",
+        "x": 0.36,
+        "y": 0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_3_-4",
+        "x": 0.54,
+        "y": -0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_3_-3",
+        "x": 0.54,
+        "y": -0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_3_-2",
+        "x": 0.54,
+        "y": -0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_3_-1",
+        "x": 0.54,
+        "y": -0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_3_0",
+        "x": 0.54,
+        "y": 0.0,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_3_1",
+        "x": 0.54,
+        "y": 0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_3_2",
+        "x": 0.54,
+        "y": 0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_3_3",
+        "x": 0.54,
+        "y": 0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_3_4",
+        "x": 0.54,
+        "y": 0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_-4",
+        "x": 0.72,
+        "y": -0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_4_-3",
+        "x": 0.72,
+        "y": -0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_-2",
+        "x": 0.72,
+        "y": -0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_4_-1",
+        "x": 0.72,
+        "y": -0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_4_0",
+        "x": 0.72,
+        "y": 0.0,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_4_1",
+        "x": 0.72,
+        "y": 0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_4_2",
+        "x": 0.72,
+        "y": 0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_4_3",
+        "x": 0.72,
+        "y": 0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_4",
+        "x": 0.72,
+        "y": 0.72,
+        "z": -0.1554
+      }
+    ]
+  },
+  "POI-9043": {
+    "subject_id": "POI-9043",
+    "full_name": "Elena Rostova",
+    "region_label": "SEC-02 (West Harbor District)",
+    "reconstruction_timestamp": "2026-12-08T12:57:05Z",
+    "topology_node_count": 88,
+    "orientation_angles": {
+      "pitch_deg": -8.5,
+      "yaw_deg": 14.0,
+      "roll_deg": 0.0
+    },
+    "network_centrality": 0.874,
+    "risk_density_index": 0.912,
+    "dispersion_radius_km": 4.8,
+    "topology_hash": "SHA256-POI-9043-3DTOPO",
+    "vertices": [
+      {
+        "node": "primary_entity",
+        "x": 0.0,
+        "y": 0.25,
+        "z": 0.35
+      },
+      {
+        "node": "syndicate_hub",
+        "x": 0.42,
+        "y": 0.45,
+        "z": -0.1
+      },
+      {
+        "node": "sector_anchor",
+        "x": -0.38,
+        "y": 0.15,
+        "z": 0.22
+      },
+      {
+        "node": "news_cluster_alpha",
+        "x": 0.18,
+        "y": -0.32,
+        "z": 0.4
+      },
+      {
+        "node": "news_cluster_beta",
+        "x": -0.25,
+        "y": -0.44,
+        "z": -0.18
+      },
+      {
+        "node": "dispatch_relay",
+        "x": 0.55,
+        "y": -0.12,
+        "z": 0.15
+      },
+      {
+        "node": "osint_source_node",
+        "x": -0.52,
+        "y": 0.48,
+        "z": -0.25
+      },
+      {
+        "node": "terrain_grid_-4_-4",
+        "x": -0.72,
+        "y": -0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_-4_-3",
+        "x": -0.72,
+        "y": -0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-4_-2",
+        "x": -0.72,
+        "y": -0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-4_-1",
+        "x": -0.72,
+        "y": -0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-4_0",
+        "x": -0.72,
+        "y": 0.0,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_-4_1",
+        "x": -0.72,
+        "y": 0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-4_2",
+        "x": -0.72,
+        "y": 0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-4_3",
+        "x": -0.72,
+        "y": 0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-4_4",
+        "x": -0.72,
+        "y": 0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_-3_-4",
+        "x": -0.54,
+        "y": -0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-3_-3",
+        "x": -0.54,
+        "y": -0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_-3_-2",
+        "x": -0.54,
+        "y": -0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-3_-1",
+        "x": -0.54,
+        "y": -0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-3_0",
+        "x": -0.54,
+        "y": 0.0,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_-3_1",
+        "x": -0.54,
+        "y": 0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-3_2",
+        "x": -0.54,
+        "y": 0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-3_3",
+        "x": -0.54,
+        "y": 0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_-3_4",
+        "x": -0.54,
+        "y": 0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-2_-4",
+        "x": -0.36,
+        "y": -0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-2_-3",
+        "x": -0.36,
+        "y": -0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-2_-2",
+        "x": -0.36,
+        "y": -0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_-2_-1",
+        "x": -0.36,
+        "y": -0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-2_0",
+        "x": -0.36,
+        "y": 0.0,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_-2_1",
+        "x": -0.36,
+        "y": 0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-2_2",
+        "x": -0.36,
+        "y": 0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_-2_3",
+        "x": -0.36,
+        "y": 0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-2_4",
+        "x": -0.36,
+        "y": 0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-1_-4",
+        "x": -0.18,
+        "y": -0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-1_-3",
+        "x": -0.18,
+        "y": -0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-1_-2",
+        "x": -0.18,
+        "y": -0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-1_-1",
+        "x": -0.18,
+        "y": -0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_-1_0",
+        "x": -0.18,
+        "y": 0.0,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_-1_1",
+        "x": -0.18,
+        "y": 0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_-1_2",
+        "x": -0.18,
+        "y": 0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-1_3",
+        "x": -0.18,
+        "y": 0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-1_4",
+        "x": -0.18,
+        "y": 0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_0_-4",
+        "x": 0.0,
+        "y": -0.72,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_0_-3",
+        "x": 0.0,
+        "y": -0.54,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_0_-2",
+        "x": 0.0,
+        "y": -0.36,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_0_-1",
+        "x": 0.0,
+        "y": -0.18,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_0_0",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.38
+      },
+      {
+        "node": "terrain_grid_0_1",
+        "x": 0.0,
+        "y": 0.18,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_0_2",
+        "x": 0.0,
+        "y": 0.36,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_0_3",
+        "x": 0.0,
+        "y": 0.54,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_0_4",
+        "x": 0.0,
+        "y": 0.72,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_1_-4",
+        "x": 0.18,
+        "y": -0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_1_-3",
+        "x": 0.18,
+        "y": -0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_1_-2",
+        "x": 0.18,
+        "y": -0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_1_-1",
+        "x": 0.18,
+        "y": -0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_1_0",
+        "x": 0.18,
+        "y": 0.0,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_1_1",
+        "x": 0.18,
+        "y": 0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_1_2",
+        "x": 0.18,
+        "y": 0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_1_3",
+        "x": 0.18,
+        "y": 0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_1_4",
+        "x": 0.18,
+        "y": 0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_2_-4",
+        "x": 0.36,
+        "y": -0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_2_-3",
+        "x": 0.36,
+        "y": -0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_2_-2",
+        "x": 0.36,
+        "y": -0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_2_-1",
+        "x": 0.36,
+        "y": -0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_2_0",
+        "x": 0.36,
+        "y": 0.0,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_2_1",
+        "x": 0.36,
+        "y": 0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_2_2",
+        "x": 0.36,
+        "y": 0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_2_3",
+        "x": 0.36,
+        "y": 0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_2_4",
+        "x": 0.36,
+        "y": 0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_3_-4",
+        "x": 0.54,
+        "y": -0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_3_-3",
+        "x": 0.54,
+        "y": -0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_3_-2",
+        "x": 0.54,
+        "y": -0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_3_-1",
+        "x": 0.54,
+        "y": -0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_3_0",
+        "x": 0.54,
+        "y": 0.0,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_3_1",
+        "x": 0.54,
+        "y": 0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_3_2",
+        "x": 0.54,
+        "y": 0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_3_3",
+        "x": 0.54,
+        "y": 0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_3_4",
+        "x": 0.54,
+        "y": 0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_-4",
+        "x": 0.72,
+        "y": -0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_4_-3",
+        "x": 0.72,
+        "y": -0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_-2",
+        "x": 0.72,
+        "y": -0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_4_-1",
+        "x": 0.72,
+        "y": -0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_4_0",
+        "x": 0.72,
+        "y": 0.0,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_4_1",
+        "x": 0.72,
+        "y": 0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_4_2",
+        "x": 0.72,
+        "y": 0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_4_3",
+        "x": 0.72,
+        "y": 0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_4",
+        "x": 0.72,
+        "y": 0.72,
+        "z": -0.1554
+      }
+    ]
+  },
+  "POI-3312": {
+    "subject_id": "POI-3312",
+    "full_name": "Raymond Cruz",
+    "region_label": "SEC-03 (North Industrial Ring)",
+    "reconstruction_timestamp": "2026-12-08T12:57:05Z",
+    "topology_node_count": 88,
+    "orientation_angles": {
+      "pitch_deg": -8.5,
+      "yaw_deg": 14.0,
+      "roll_deg": 0.0
+    },
+    "network_centrality": 0.874,
+    "risk_density_index": 0.912,
+    "dispersion_radius_km": 4.8,
+    "topology_hash": "SHA256-POI-3312-3DTOPO",
+    "vertices": [
+      {
+        "node": "primary_entity",
+        "x": 0.0,
+        "y": 0.25,
+        "z": 0.35
+      },
+      {
+        "node": "syndicate_hub",
+        "x": 0.42,
+        "y": 0.45,
+        "z": -0.1
+      },
+      {
+        "node": "sector_anchor",
+        "x": -0.38,
+        "y": 0.15,
+        "z": 0.22
+      },
+      {
+        "node": "news_cluster_alpha",
+        "x": 0.18,
+        "y": -0.32,
+        "z": 0.4
+      },
+      {
+        "node": "news_cluster_beta",
+        "x": -0.25,
+        "y": -0.44,
+        "z": -0.18
+      },
+      {
+        "node": "dispatch_relay",
+        "x": 0.55,
+        "y": -0.12,
+        "z": 0.15
+      },
+      {
+        "node": "osint_source_node",
+        "x": -0.52,
+        "y": 0.48,
+        "z": -0.25
+      },
+      {
+        "node": "terrain_grid_-4_-4",
+        "x": -0.72,
+        "y": -0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_-4_-3",
+        "x": -0.72,
+        "y": -0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-4_-2",
+        "x": -0.72,
+        "y": -0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-4_-1",
+        "x": -0.72,
+        "y": -0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-4_0",
+        "x": -0.72,
+        "y": 0.0,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_-4_1",
+        "x": -0.72,
+        "y": 0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-4_2",
+        "x": -0.72,
+        "y": 0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-4_3",
+        "x": -0.72,
+        "y": 0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-4_4",
+        "x": -0.72,
+        "y": 0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_-3_-4",
+        "x": -0.54,
+        "y": -0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-3_-3",
+        "x": -0.54,
+        "y": -0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_-3_-2",
+        "x": -0.54,
+        "y": -0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-3_-1",
+        "x": -0.54,
+        "y": -0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-3_0",
+        "x": -0.54,
+        "y": 0.0,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_-3_1",
+        "x": -0.54,
+        "y": 0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-3_2",
+        "x": -0.54,
+        "y": 0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-3_3",
+        "x": -0.54,
+        "y": 0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_-3_4",
+        "x": -0.54,
+        "y": 0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-2_-4",
+        "x": -0.36,
+        "y": -0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-2_-3",
+        "x": -0.36,
+        "y": -0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-2_-2",
+        "x": -0.36,
+        "y": -0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_-2_-1",
+        "x": -0.36,
+        "y": -0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-2_0",
+        "x": -0.36,
+        "y": 0.0,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_-2_1",
+        "x": -0.36,
+        "y": 0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-2_2",
+        "x": -0.36,
+        "y": 0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_-2_3",
+        "x": -0.36,
+        "y": 0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-2_4",
+        "x": -0.36,
+        "y": 0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-1_-4",
+        "x": -0.18,
+        "y": -0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-1_-3",
+        "x": -0.18,
+        "y": -0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-1_-2",
+        "x": -0.18,
+        "y": -0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-1_-1",
+        "x": -0.18,
+        "y": -0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_-1_0",
+        "x": -0.18,
+        "y": 0.0,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_-1_1",
+        "x": -0.18,
+        "y": 0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_-1_2",
+        "x": -0.18,
+        "y": 0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-1_3",
+        "x": -0.18,
+        "y": 0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-1_4",
+        "x": -0.18,
+        "y": 0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_0_-4",
+        "x": 0.0,
+        "y": -0.72,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_0_-3",
+        "x": 0.0,
+        "y": -0.54,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_0_-2",
+        "x": 0.0,
+        "y": -0.36,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_0_-1",
+        "x": 0.0,
+        "y": -0.18,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_0_0",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.38
+      },
+      {
+        "node": "terrain_grid_0_1",
+        "x": 0.0,
+        "y": 0.18,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_0_2",
+        "x": 0.0,
+        "y": 0.36,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_0_3",
+        "x": 0.0,
+        "y": 0.54,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_0_4",
+        "x": 0.0,
+        "y": 0.72,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_1_-4",
+        "x": 0.18,
+        "y": -0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_1_-3",
+        "x": 0.18,
+        "y": -0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_1_-2",
+        "x": 0.18,
+        "y": -0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_1_-1",
+        "x": 0.18,
+        "y": -0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_1_0",
+        "x": 0.18,
+        "y": 0.0,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_1_1",
+        "x": 0.18,
+        "y": 0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_1_2",
+        "x": 0.18,
+        "y": 0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_1_3",
+        "x": 0.18,
+        "y": 0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_1_4",
+        "x": 0.18,
+        "y": 0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_2_-4",
+        "x": 0.36,
+        "y": -0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_2_-3",
+        "x": 0.36,
+        "y": -0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_2_-2",
+        "x": 0.36,
+        "y": -0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_2_-1",
+        "x": 0.36,
+        "y": -0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_2_0",
+        "x": 0.36,
+        "y": 0.0,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_2_1",
+        "x": 0.36,
+        "y": 0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_2_2",
+        "x": 0.36,
+        "y": 0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_2_3",
+        "x": 0.36,
+        "y": 0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_2_4",
+        "x": 0.36,
+        "y": 0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_3_-4",
+        "x": 0.54,
+        "y": -0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_3_-3",
+        "x": 0.54,
+        "y": -0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_3_-2",
+        "x": 0.54,
+        "y": -0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_3_-1",
+        "x": 0.54,
+        "y": -0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_3_0",
+        "x": 0.54,
+        "y": 0.0,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_3_1",
+        "x": 0.54,
+        "y": 0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_3_2",
+        "x": 0.54,
+        "y": 0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_3_3",
+        "x": 0.54,
+        "y": 0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_3_4",
+        "x": 0.54,
+        "y": 0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_-4",
+        "x": 0.72,
+        "y": -0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_4_-3",
+        "x": 0.72,
+        "y": -0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_-2",
+        "x": 0.72,
+        "y": -0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_4_-1",
+        "x": 0.72,
+        "y": -0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_4_0",
+        "x": 0.72,
+        "y": 0.0,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_4_1",
+        "x": 0.72,
+        "y": 0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_4_2",
+        "x": 0.72,
+        "y": 0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_4_3",
+        "x": 0.72,
+        "y": 0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_4",
+        "x": 0.72,
+        "y": 0.72,
+        "z": -0.1554
+      }
+    ]
+  },
+  "POI-5520": {
+    "subject_id": "POI-5520",
+    "full_name": "Sophia Chen",
+    "region_label": "SEC-05 (East Tech Corridor)",
+    "reconstruction_timestamp": "2026-12-08T12:57:05Z",
+    "topology_node_count": 88,
+    "orientation_angles": {
+      "pitch_deg": -8.5,
+      "yaw_deg": 14.0,
+      "roll_deg": 0.0
+    },
+    "network_centrality": 0.874,
+    "risk_density_index": 0.912,
+    "dispersion_radius_km": 4.8,
+    "topology_hash": "SHA256-POI-5520-3DTOPO",
+    "vertices": [
+      {
+        "node": "primary_entity",
+        "x": 0.0,
+        "y": 0.25,
+        "z": 0.35
+      },
+      {
+        "node": "syndicate_hub",
+        "x": 0.42,
+        "y": 0.45,
+        "z": -0.1
+      },
+      {
+        "node": "sector_anchor",
+        "x": -0.38,
+        "y": 0.15,
+        "z": 0.22
+      },
+      {
+        "node": "news_cluster_alpha",
+        "x": 0.18,
+        "y": -0.32,
+        "z": 0.4
+      },
+      {
+        "node": "news_cluster_beta",
+        "x": -0.25,
+        "y": -0.44,
+        "z": -0.18
+      },
+      {
+        "node": "dispatch_relay",
+        "x": 0.55,
+        "y": -0.12,
+        "z": 0.15
+      },
+      {
+        "node": "osint_source_node",
+        "x": -0.52,
+        "y": 0.48,
+        "z": -0.25
+      },
+      {
+        "node": "terrain_grid_-4_-4",
+        "x": -0.72,
+        "y": -0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_-4_-3",
+        "x": -0.72,
+        "y": -0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-4_-2",
+        "x": -0.72,
+        "y": -0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-4_-1",
+        "x": -0.72,
+        "y": -0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-4_0",
+        "x": -0.72,
+        "y": 0.0,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_-4_1",
+        "x": -0.72,
+        "y": 0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-4_2",
+        "x": -0.72,
+        "y": 0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-4_3",
+        "x": -0.72,
+        "y": 0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-4_4",
+        "x": -0.72,
+        "y": 0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_-3_-4",
+        "x": -0.54,
+        "y": -0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-3_-3",
+        "x": -0.54,
+        "y": -0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_-3_-2",
+        "x": -0.54,
+        "y": -0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-3_-1",
+        "x": -0.54,
+        "y": -0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-3_0",
+        "x": -0.54,
+        "y": 0.0,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_-3_1",
+        "x": -0.54,
+        "y": 0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-3_2",
+        "x": -0.54,
+        "y": 0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-3_3",
+        "x": -0.54,
+        "y": 0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_-3_4",
+        "x": -0.54,
+        "y": 0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-2_-4",
+        "x": -0.36,
+        "y": -0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-2_-3",
+        "x": -0.36,
+        "y": -0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-2_-2",
+        "x": -0.36,
+        "y": -0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_-2_-1",
+        "x": -0.36,
+        "y": -0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-2_0",
+        "x": -0.36,
+        "y": 0.0,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_-2_1",
+        "x": -0.36,
+        "y": 0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-2_2",
+        "x": -0.36,
+        "y": 0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_-2_3",
+        "x": -0.36,
+        "y": 0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-2_4",
+        "x": -0.36,
+        "y": 0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-1_-4",
+        "x": -0.18,
+        "y": -0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-1_-3",
+        "x": -0.18,
+        "y": -0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-1_-2",
+        "x": -0.18,
+        "y": -0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-1_-1",
+        "x": -0.18,
+        "y": -0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_-1_0",
+        "x": -0.18,
+        "y": 0.0,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_-1_1",
+        "x": -0.18,
+        "y": 0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_-1_2",
+        "x": -0.18,
+        "y": 0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-1_3",
+        "x": -0.18,
+        "y": 0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-1_4",
+        "x": -0.18,
+        "y": 0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_0_-4",
+        "x": 0.0,
+        "y": -0.72,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_0_-3",
+        "x": 0.0,
+        "y": -0.54,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_0_-2",
+        "x": 0.0,
+        "y": -0.36,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_0_-1",
+        "x": 0.0,
+        "y": -0.18,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_0_0",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.38
+      },
+      {
+        "node": "terrain_grid_0_1",
+        "x": 0.0,
+        "y": 0.18,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_0_2",
+        "x": 0.0,
+        "y": 0.36,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_0_3",
+        "x": 0.0,
+        "y": 0.54,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_0_4",
+        "x": 0.0,
+        "y": 0.72,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_1_-4",
+        "x": 0.18,
+        "y": -0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_1_-3",
+        "x": 0.18,
+        "y": -0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_1_-2",
+        "x": 0.18,
+        "y": -0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_1_-1",
+        "x": 0.18,
+        "y": -0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_1_0",
+        "x": 0.18,
+        "y": 0.0,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_1_1",
+        "x": 0.18,
+        "y": 0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_1_2",
+        "x": 0.18,
+        "y": 0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_1_3",
+        "x": 0.18,
+        "y": 0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_1_4",
+        "x": 0.18,
+        "y": 0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_2_-4",
+        "x": 0.36,
+        "y": -0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_2_-3",
+        "x": 0.36,
+        "y": -0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_2_-2",
+        "x": 0.36,
+        "y": -0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_2_-1",
+        "x": 0.36,
+        "y": -0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_2_0",
+        "x": 0.36,
+        "y": 0.0,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_2_1",
+        "x": 0.36,
+        "y": 0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_2_2",
+        "x": 0.36,
+        "y": 0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_2_3",
+        "x": 0.36,
+        "y": 0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_2_4",
+        "x": 0.36,
+        "y": 0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_3_-4",
+        "x": 0.54,
+        "y": -0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_3_-3",
+        "x": 0.54,
+        "y": -0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_3_-2",
+        "x": 0.54,
+        "y": -0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_3_-1",
+        "x": 0.54,
+        "y": -0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_3_0",
+        "x": 0.54,
+        "y": 0.0,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_3_1",
+        "x": 0.54,
+        "y": 0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_3_2",
+        "x": 0.54,
+        "y": 0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_3_3",
+        "x": 0.54,
+        "y": 0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_3_4",
+        "x": 0.54,
+        "y": 0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_-4",
+        "x": 0.72,
+        "y": -0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_4_-3",
+        "x": 0.72,
+        "y": -0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_-2",
+        "x": 0.72,
+        "y": -0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_4_-1",
+        "x": 0.72,
+        "y": -0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_4_0",
+        "x": 0.72,
+        "y": 0.0,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_4_1",
+        "x": 0.72,
+        "y": 0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_4_2",
+        "x": 0.72,
+        "y": 0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_4_3",
+        "x": 0.72,
+        "y": 0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_4",
+        "x": 0.72,
+        "y": 0.72,
+        "z": -0.1554
+      }
+    ]
+  },
+  "POI-1104": {
+    "subject_id": "POI-1104",
+    "full_name": "Jordan Blake",
+    "region_label": "SEC-06 (South Transit Hub)",
+    "reconstruction_timestamp": "2026-12-08T12:57:05Z",
+    "topology_node_count": 88,
+    "orientation_angles": {
+      "pitch_deg": -8.5,
+      "yaw_deg": 14.0,
+      "roll_deg": 0.0
+    },
+    "network_centrality": 0.874,
+    "risk_density_index": 0.912,
+    "dispersion_radius_km": 4.8,
+    "topology_hash": "SHA256-POI-1104-3DTOPO",
+    "vertices": [
+      {
+        "node": "primary_entity",
+        "x": 0.0,
+        "y": 0.25,
+        "z": 0.35
+      },
+      {
+        "node": "syndicate_hub",
+        "x": 0.42,
+        "y": 0.45,
+        "z": -0.1
+      },
+      {
+        "node": "sector_anchor",
+        "x": -0.38,
+        "y": 0.15,
+        "z": 0.22
+      },
+      {
+        "node": "news_cluster_alpha",
+        "x": 0.18,
+        "y": -0.32,
+        "z": 0.4
+      },
+      {
+        "node": "news_cluster_beta",
+        "x": -0.25,
+        "y": -0.44,
+        "z": -0.18
+      },
+      {
+        "node": "dispatch_relay",
+        "x": 0.55,
+        "y": -0.12,
+        "z": 0.15
+      },
+      {
+        "node": "osint_source_node",
+        "x": -0.52,
+        "y": 0.48,
+        "z": -0.25
+      },
+      {
+        "node": "terrain_grid_-4_-4",
+        "x": -0.72,
+        "y": -0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_-4_-3",
+        "x": -0.72,
+        "y": -0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-4_-2",
+        "x": -0.72,
+        "y": -0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-4_-1",
+        "x": -0.72,
+        "y": -0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-4_0",
+        "x": -0.72,
+        "y": 0.0,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_-4_1",
+        "x": -0.72,
+        "y": 0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-4_2",
+        "x": -0.72,
+        "y": 0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-4_3",
+        "x": -0.72,
+        "y": 0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-4_4",
+        "x": -0.72,
+        "y": 0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_-3_-4",
+        "x": -0.54,
+        "y": -0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-3_-3",
+        "x": -0.54,
+        "y": -0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_-3_-2",
+        "x": -0.54,
+        "y": -0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-3_-1",
+        "x": -0.54,
+        "y": -0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-3_0",
+        "x": -0.54,
+        "y": 0.0,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_-3_1",
+        "x": -0.54,
+        "y": 0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-3_2",
+        "x": -0.54,
+        "y": 0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-3_3",
+        "x": -0.54,
+        "y": 0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_-3_4",
+        "x": -0.54,
+        "y": 0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_-2_-4",
+        "x": -0.36,
+        "y": -0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-2_-3",
+        "x": -0.36,
+        "y": -0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-2_-2",
+        "x": -0.36,
+        "y": -0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_-2_-1",
+        "x": -0.36,
+        "y": -0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-2_0",
+        "x": -0.36,
+        "y": 0.0,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_-2_1",
+        "x": -0.36,
+        "y": 0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-2_2",
+        "x": -0.36,
+        "y": 0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_-2_3",
+        "x": -0.36,
+        "y": 0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_-2_4",
+        "x": -0.36,
+        "y": 0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_-1_-4",
+        "x": -0.18,
+        "y": -0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_-1_-3",
+        "x": -0.18,
+        "y": -0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-1_-2",
+        "x": -0.18,
+        "y": -0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-1_-1",
+        "x": -0.18,
+        "y": -0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_-1_0",
+        "x": -0.18,
+        "y": 0.0,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_-1_1",
+        "x": -0.18,
+        "y": 0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_-1_2",
+        "x": -0.18,
+        "y": 0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_-1_3",
+        "x": -0.18,
+        "y": 0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_-1_4",
+        "x": -0.18,
+        "y": 0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_0_-4",
+        "x": 0.0,
+        "y": -0.72,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_0_-3",
+        "x": 0.0,
+        "y": -0.54,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_0_-2",
+        "x": 0.0,
+        "y": -0.36,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_0_-1",
+        "x": 0.0,
+        "y": -0.18,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_0_0",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.38
+      },
+      {
+        "node": "terrain_grid_0_1",
+        "x": 0.0,
+        "y": 0.18,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_0_2",
+        "x": 0.0,
+        "y": 0.36,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_0_3",
+        "x": 0.0,
+        "y": 0.54,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_0_4",
+        "x": 0.0,
+        "y": 0.72,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_1_-4",
+        "x": 0.18,
+        "y": -0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_1_-3",
+        "x": 0.18,
+        "y": -0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_1_-2",
+        "x": 0.18,
+        "y": -0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_1_-1",
+        "x": 0.18,
+        "y": -0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_1_0",
+        "x": 0.18,
+        "y": 0.0,
+        "z": 0.3735
+      },
+      {
+        "node": "terrain_grid_1_1",
+        "x": 0.18,
+        "y": 0.18,
+        "z": 0.3653
+      },
+      {
+        "node": "terrain_grid_1_2",
+        "x": 0.18,
+        "y": 0.36,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_1_3",
+        "x": 0.18,
+        "y": 0.54,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_1_4",
+        "x": 0.18,
+        "y": 0.72,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_2_-4",
+        "x": 0.36,
+        "y": -0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_2_-3",
+        "x": 0.36,
+        "y": -0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_2_-2",
+        "x": 0.36,
+        "y": -0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_2_-1",
+        "x": 0.36,
+        "y": -0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_2_0",
+        "x": 0.36,
+        "y": 0.0,
+        "z": 0.344
+      },
+      {
+        "node": "terrain_grid_2_1",
+        "x": 0.36,
+        "y": 0.18,
+        "z": 0.3311
+      },
+      {
+        "node": "terrain_grid_2_2",
+        "x": 0.36,
+        "y": 0.36,
+        "z": 0.2847
+      },
+      {
+        "node": "terrain_grid_2_3",
+        "x": 0.36,
+        "y": 0.54,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_2_4",
+        "x": 0.36,
+        "y": 0.72,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_3_-4",
+        "x": 0.54,
+        "y": -0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_3_-3",
+        "x": 0.54,
+        "y": -0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_3_-2",
+        "x": 0.54,
+        "y": -0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_3_-1",
+        "x": 0.54,
+        "y": -0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_3_0",
+        "x": 0.54,
+        "y": 0.0,
+        "z": 0.267
+      },
+      {
+        "node": "terrain_grid_3_1",
+        "x": 0.54,
+        "y": 0.18,
+        "z": 0.2485
+      },
+      {
+        "node": "terrain_grid_3_2",
+        "x": 0.54,
+        "y": 0.36,
+        "z": 0.1888
+      },
+      {
+        "node": "terrain_grid_3_3",
+        "x": 0.54,
+        "y": 0.54,
+        "z": 0.083
+      },
+      {
+        "node": "terrain_grid_3_4",
+        "x": 0.54,
+        "y": 0.72,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_-4",
+        "x": 0.72,
+        "y": -0.72,
+        "z": -0.1554
+      },
+      {
+        "node": "terrain_grid_4_-3",
+        "x": 0.72,
+        "y": -0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_-2",
+        "x": 0.72,
+        "y": -0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_4_-1",
+        "x": 0.72,
+        "y": -0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_4_0",
+        "x": 0.72,
+        "y": 0.0,
+        "z": 0.1255
+      },
+      {
+        "node": "terrain_grid_4_1",
+        "x": 0.72,
+        "y": 0.18,
+        "z": 0.1042
+      },
+      {
+        "node": "terrain_grid_4_2",
+        "x": 0.72,
+        "y": 0.36,
+        "z": 0.0411
+      },
+      {
+        "node": "terrain_grid_4_3",
+        "x": 0.72,
+        "y": 0.54,
+        "z": -0.0553
+      },
+      {
+        "node": "terrain_grid_4_4",
+        "x": 0.72,
+        "y": 0.72,
+        "z": -0.1554
+      }
+    ]
+  }
+}
