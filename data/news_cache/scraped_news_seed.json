@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Police Investigate Overnight Armed Robbery Near Downtown Central Commercial Plaza",
+    "summary": "Authorities responded to reports of an armed robbery involving a firearm outside a commercial plaza in Downtown Central late Tuesday.",
+    "source": "Metro Daily Chronicle",
+    "url": "https://example.org/news/downtown-armed-robbery",
+    "published_at": "2026-12-09T22:15:00Z"
+  },
+  {
+    "title": "West Harbor District Warehouses Targeted in Coordinated Cargo Burglary",
+    "summary": "Port authorities reported forced entry at an industrial warehouse in the West Harbor District with suspects using pry tools.",
+    "source": "Civic Safety Wire",
+    "url": "https://example.org/news/harbor-warehouse-burglary",
+    "published_at": "2026-12-09T18:40:00Z"
+  },
+  {
+    "title": "Data Center Intrusion Attempt Flagged Along East Tech Corridor",
+    "summary": "Cyber response units neutralized a hardware injector attempt at a data center facility in East Tech Corridor.",
+    "source": "Regional Crime Gazette",
+    "url": "https://example.org/news/east-tech-cyber-intrusion",
+    "published_at": "2026-12-09T15:10:00Z"
+  },
+  {
+    "title": "Transit Police Report Aggravated Assault at South Transit Hub",
+    "summary": "Commuters alerted transit officers after an assault near the South Transit Hub concourse involving a blunt object.",
+    "source": "Urban Open-Source Blotter",
+    "url": "https://example.org/news/south-transit-assault",
+    "published_at": "2026-12-09T11:25:00Z"
+  },
+  {
+    "title": "Vehicle Theft Ring Disrupted Near University Heights Parking Structure",
+    "summary": "Local patrol units recovered three stolen vehicles near the University Heights parking complex.",
+    "source": "Metro Daily Chronicle",
+    "url": "https://example.org/news/university-vehicle-theft",
+    "published_at": "2026-12-09T08:05:00Z"
+  }
+]
