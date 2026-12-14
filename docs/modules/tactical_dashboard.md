@@ -1,6 +1,6 @@
 # ARGUS Sentinel - Tactical Dashboard Module Documentation
 
-Next-generation Command Center frontend inspired by high-threat cartography and tactical reconnaissance consoles.
+Multi-mode regional command center frontend providing interactive Leaflet mapping, autonomous news scraping controls, Three.js 3D threat topology visualization, Human-in-the-Loop (HITL) verification, and autonomous AI agent investigations.
 
 ## Module Tree Structure
 
@@ -15,22 +15,22 @@ services/tactical-dashboard/
     └── main.py
 ```
 
-## Workflow Diagram
+## Dashboard Interaction Flow
 
 ```mermaid
 flowchart TD
-    User[Officer / Commander] --> Browser[Web Browser]
+    User[Analyst / Operator] --> Browser[Web Browser]
     Browser --> Server[Dashboard Web Server :3000]
-    
+
     subgraph Views
-        Map[Tactical Grid Map & Heatmap]
-        CCTV[CCTV Video Recon Matrix & Reticles]
-        Mesh[3D Facial Mesh Reconstructor]
+        Map[Multi-Mode Regional Map & RNN Forecast]
+        Scraper[Autonomous News & Text Scraper]
+        Mesh[3D Threat Topology Reconstructor]
         HITL[Human-In-The-Loop Audit Station]
         Agent[Autonomous AI Agent Console]
         Streams[Stream Pipeline Monitor]
     end
-    
+
     Browser --> Views
     Views <-->|WebSocket & REST| Gateway[Gateway API :8000]
 ```
@@ -39,9 +39,9 @@ flowchart TD
 <summary>Click to Expand Technical Capabilities</summary>
 
 ### Features
-1. **Interactive Cartography**: High-contrast dark basemap with pulsing threat markers, sector filtering, and inter-node vector arcs.
-2. **CCTV Target HUD**: Video surveillance frame with tracking brackets, vertical biometric scan animations, verified dossier popups, and technical telemetry panels.
-3. **Three.js 3D Facial Mesh**: Interactive 468-point cranial wireframe with rotation controls (pitch, yaw, roll) and landmark topology storage.
-4. **Human-In-The-Loop Modal**: Split verification station for approving, rejecting, or escalating suspect detections with operator audit logging.
-5. **Autonomous Agent Interface**: On-demand generation of investigation dossiers leveraging local neural engines.
+1. **Multi-Mode Regional Map**: Switch seamlessly between `Live Incidents`, `Current Crime Rates`, and `RNN Future Forecast` (`Elman RNN`, `Hybrid`, `Moving Avg`).
+2. **News & Text Scraper**: Trigger RSS auto-scraping, scrape target URLs, analyze raw text, and ingest results onto the map with one click.
+3. **Three.js 3D Threat Topology**: Interactive 3D risk terrain and entity network constellation with pitch, yaw, and roll controls.
+4. **Human-In-The-Loop Modal**: Native `<dialog>` verification station for approving, rejecting, or escalating flagged intelligence items.
+5. **Autonomous Agent Interface**: Knowledge graph traversal and local LLM briefings.
 </details>
