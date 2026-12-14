@@ -36,43 +36,42 @@
 
 ---
 
-## Overview: Transformation from Azure to ARGUS Sentinel
+## Overview
 
-**ARGUS SENTINEL** (formerly *Azure-RealTime-Crime-Predictive-Analytics-System*) is an autonomous reconnaissance, geospatial urban surveillance, and real-time predictive intelligence platform designed for municipal settlements.
+**ARGUS SENTINEL** is an open-source, microservices-based regional crime intelligence, autonomous web news scraping, and predictive forecasting platform built for municipal safety analysis.
 
-The project has been completely re-architected from expensive proprietary cloud suites (Microsoft Azure, Azure ML, Databricks, AWS SageMaker, Event Hubs) into a **100% free, open-source microservices ecosystem**:
+Designed as a **100% free, open-source microservices ecosystem**, ARGUS Sentinel processes unstructured text, police blotters, CAD dispatches, and live scraped internet news to map current regional crime rates and forecast future crime trends:
 
-1. **Dual-Head Crime Severity Engine**: Predicts continuous severity ratings (10 to 100) and categorical tiers (Low, Medium, High, Critical) using local Gradient Boosting and Random Forest ensembles with zero paid API calls.
-2. **CCTV Optical Reconnaissance Matrix**: High-angle crowd and street surveillance HUD with target acquisition corner reticles, scanning beams, tracking identifiers (`TRK-XXXX`), and verified social footprint matching.
-3. **3D Facial Mesh Reconstruction**: Synthesizes 468-point cranial wireframe landmark topology from detected subjects, calculates pitch/yaw/roll rotations, and saves 3D profiles to the database.
-4. **Human-in-the-Loop (HITL) Verification**: Interactive commander review station that holds ambiguous or critical detections for manual verification, preserving an immutable audit log.
-5. **Crime Ontology & Autonomous Agent**: Multi-hop knowledge graph (NetworkX) connected to local LLM inference engines (such as Gemma, Llama, or DeepSeek via OpenAI-compatible endpoints) for autonomous incident investigation.
-6. **Tactical Command Center Web UI**: Interactive dark-matter cyber-command map inspired by tactical threat networks, featuring live telemetry tickers, multiple map modes, Three.js 3D mesh rendering, and real-time WebSocket notifications.
+1. **RNN Temporal Crime-Rate Forecaster**: Trains a Recurrent Neural Network (Elman RNN with Backpropagation Through Time) on regional daily crime-rate sequences to forecast multi-step future crime rates, trend directions (`RISING`, `STABLE`, `DECLINING`), and risk tiers across urban sectors, alongside `RNN`, `Hybrid`, and `Moving Avg` forecasting modes.
+2. **Dual-Head Severity & Text NLP Engine**: Predicts continuous severity ratings (10 to 100) and categorical tiers (`Low`, `Medium`, `High`, `Critical`) using Gradient Boosting, Random Forest ensembles, and TF-IDF + Logistic Regression text classification on news and report summaries.
+3. **Autonomous Internet News & Web Scraper**: Multi-mode scraping and NLP extraction engine (`Auto RSS News Scraper`, `Target Site URL Scraper`, `Raw Text / Blotter NLP`, and `OSINT Dossiers`) that fetches public-safety news from the web, classifies crime types and regions, and ingests events onto the live map.
+4. **Human-in-the-Loop (HITL) Verification**: Interactive audit console that queues flagged news correlations and high-risk OSINT entity matches for manual operator verification, preserving an immutable audit trail.
+5. **3D Spatial Threat Topology & Crime Ontology Agent**: Interactive Three.js 3D threat-terrain and entity-network visualizer paired with a NetworkX multi-hop knowledge graph and local LLM inference endpoints (Gemma, Llama, DeepSeek) for autonomous briefings.
+6. **Multi-Mode Regional Map Dashboard**: Interactive dark-matter cartography with switchable map modes (`Live Incidents`, `Current Regional Crime Rates`, `RNN Future Forecast`), live WebSocket updates, and stream connector telemetry.
 
 ---
 
 ## Project Tree Structure
 
 ```text
-Azure-RealTime-Crime-Predictive-Analytics-System/
+argus-sentinel/
 ├── .env.example                                  # Master environment configuration template
 ├── .gitignore                                    # Git ignore rules
 ├── docker-compose.yml                            # Multi-container orchestration (All 6 microservices + Redpanda + Redis)
 ├── LICENSE.md                                    # MIT Open Source License
 ├── README.md                                     # Comprehensive platform master documentation
 ├── assets/
-│   ├── branding/
-│   │   ├── argus_banner.svg                      # Platform banner with tactical vector styling
-│   │   └── argus_icon.svg                        # Cyber-reticle sentinel application icon
-│   └── surveillance/
-│       ├── cctv_target_lock_sample1.jpeg         # Real surveillance frame sample (Target lock HUD)
-│       └── cctv_target_lock_sample2.jpeg         # Real surveillance frame sample (Subject crop)
+│   └── branding/
+│       ├── argus_banner.svg                      # Platform banner with tactical vector styling
+│       └── argus_icon.svg                        # Sentinel radar application icon
 ├── data/
 │   ├── crime_records/
-│   │   └── crime_settlement_data.json            # 250+ municipal incident records with ZERO null values
+│   │   └── crime_settlement_data.json            # 320+ municipal incident records with ZERO null values
 │   ├── intelligence/
-│   │   ├── 3d_facial_profiles.json               # 3D cranial landmark vertices, depth maps, and IPD metrics
-│   │   └── persons_of_interest.json              # Verified POI dossiers, 128-d vector embeddings, and social footprints
+│   │   ├── 3d_topology_profiles.json             # 3D regional risk terrain & entity network topology profiles
+│   │   └── persons_of_interest.json              # Verified OSINT dossiers, 128-d embeddings, and social footprints
+│   ├── news_cache/
+│   │   └── scraped_news_seed.json                # Deterministic offline news cache fallback
 │   └── ontology/
 │       └── urban_crime_ontology.json             # Knowledge graph classes, relationships, and verified triples
 ├── docs/
@@ -87,16 +86,16 @@ Azure-RealTime-Crime-Predictive-Analytics-System/
 │   │   ├── developer_guide.md                    # Contributor guide, extension recipes, and coding standards
 │   │   └── newbie_guide.md                       # Beginner setup instructions with zero assumed knowledge
 │   └── modules/
-│       ├── crime_prediction.md                   # ML severity classification microservice guide
+│       ├── crime_prediction.md                   # ML severity, text NLP, and RNN forecasting microservice guide
 │       ├── gateway_api.md                        # Central gateway and WebSocket router guide
+│       ├── intelligence_hitl.md                  # OSINT matching, 3D topology, and HITL verification guide
 │       ├── ontology_agent.md                     # Knowledge graph and autonomous agent guide
-│       ├── stream_ingestion.md                   # Multi-source stream ingestion guide
-│       ├── surveillance_recon.md                 # Biometrics, 3D mesh, and HITL verification guide
-│       └── tactical_dashboard.md                 # Tactical command center frontend guide
+│       ├── stream_ingestion.md                   # Autonomous news scraper and stream ingestion guide
+│       └── tactical_dashboard.md                 # Multi-mode regional command dashboard guide
 ├── scripts/
 │   └── generate_seeds.py                         # Deterministic dataset synthesizer ensuring zero null values
 ├── services/
-│   ├── crime-prediction-service/                 # Microservice 1: ML Severity & Hotspot Forecasting (Port 8001)
+│   ├── crime-prediction-service/                 # Microservice 1: ML Severity, Text NLP & RNN Forecasting (Port 8001)
 │   │   ├── Dockerfile
 │   │   ├── pyproject.toml
 │   │   ├── README.md
@@ -104,7 +103,9 @@ Azure-RealTime-Crime-Predictive-Analytics-System/
 │   │       ├── config.py
 │   │       ├── hotspot_forecaster.py
 │   │       ├── main.py
-│   │       └── model_trainer.py
+│   │       ├── model_trainer.py
+│   │       ├── rnn_forecaster.py
+│   │       └── text_classifier.py
 │   ├── gateway-api/                              # Microservice 2: Central API Gateway & WebSocket Hub (Port 8000)
 │   │   ├── Dockerfile
 │   │   ├── pyproject.toml
@@ -113,7 +114,17 @@ Azure-RealTime-Crime-Predictive-Analytics-System/
 │   │       ├── config.py
 │   │       ├── main.py
 │   │       └── websocket_manager.py
-│   ├── ontology-agent-service/                   # Microservice 3: Knowledge Graph & Autonomous AI Agent (Port 8004)
+│   ├── intelligence-hitl-service/                # Microservice 3: OSINT Matching, 3D Topology & HITL (Port 8002)
+│   │   ├── Dockerfile
+│   │   ├── pyproject.toml
+│   │   ├── README.md
+│   │   └── src/
+│   │       ├── config.py
+│   │       ├── entity_matcher.py
+│   │       ├── hitl_engine.py
+│   │       ├── main.py
+│   │       └── topology_3d_engine.py
+│   ├── ontology-agent-service/                   # Microservice 4: Knowledge Graph & Autonomous AI Agent (Port 8004)
 │   │   ├── Dockerfile
 │   │   ├── pyproject.toml
 │   │   ├── README.md
@@ -122,7 +133,7 @@ Azure-RealTime-Crime-Predictive-Analytics-System/
 │   │       ├── config.py
 │   │       ├── graph_engine.py
 │   │       └── main.py
-│   ├── stream-ingestion-service/                 # Microservice 4: Multi-Protocol Stream Ingestion (Port 8003)
+│   ├── stream-ingestion-service/                 # Microservice 5: Autonomous Web/RSS News Scraper & Streams (Port 8003)
 │   │   ├── Dockerfile
 │   │   ├── pyproject.toml
 │   │   ├── README.md
@@ -133,32 +144,24 @@ Azure-RealTime-Crime-Predictive-Analytics-System/
 │   │           ├── batch_loader.py
 │   │           ├── geojson_stream.py
 │   │           ├── kafka_connector.py
+│   │           ├── news_scraper.py
 │   │           └── redis_connector.py
-│   ├── surveillance-recon-service/               # Microservice 5: CCTV Recon, 3D Mesh & HITL (Port 8002)
-│   │   ├── Dockerfile
-│   │   ├── pyproject.toml
-│   │   ├── README.md
-│   │   └── src/
-│   │       ├── biometric_matcher.py
-│   │       ├── config.py
-│   │       ├── hitl_engine.py
-│   │       ├── main.py
-│   │       └── mesh_3d_engine.py
-│   └── tactical-dashboard/                       # Microservice 6: Tactical Command Center Frontend (Port 3000)
+│   └── tactical-dashboard/                       # Microservice 6: Multi-Mode Regional Command Frontend (Port 3000)
 │       ├── Dockerfile
 │       ├── pyproject.toml
 │       ├── README.md
 │       ├── public/
-│       │   └── index.html                        # Cyberpunk HUD interface with Three.js and Leaflet
+│       │   └── index.html                        # Multi-mode Leaflet map, News Scraper, Three.js 3D & HITL UI
 │       └── src/
 │           └── main.py
 └── tests/
     ├── integration/
-    │   └── test_gateway.py                       # End-to-end API gateway and proxy tests
+    │   └── test_gateway.py                       # End-to-end API gateway, news scrape, and RNN forecast tests
     └── unit/
+        ├── test_intelligence.py                  # OSINT vector/text matching, 3D topology, and HITL tests
         ├── test_ontology.py                      # Knowledge graph traversal tests
-        ├── test_prediction.py                    # ML severity and hotspot clustering tests
-        └── test_surveillance.py                  # Biometric vector search, 3D mesh, and HITL tests
+        ├── test_prediction.py                    # ML severity, text NLP, hotspot, and RNN forecasting tests
+        └── test_scraper.py                       # Autonomous RSS/HTML/text news scraping and extraction tests
 ```
 
 ---
@@ -170,31 +173,31 @@ Azure-RealTime-Crime-Predictive-Analytics-System/
 |                                  TACTICAL COMMAND CENTER UI                                     |
 |                                    (Port 3000 / Web Browser)                                    |
 |                                                                                                 |
-|  [Tactical Grid Map]   [CCTV Recon Matrix]   [3D Facial Mesh]   [HITL Audit]   [AI Investigator]|
+|  [Multi-Mode Map & RNN]  [News & Text Scraper]  [3D Topology]  [HITL Audit]  [AI Investigator]  |
 +-------------------------------------------------------------------------------------------------+
                                                 |
                                         HTTP REST / WebSockets
-                                                |
-                                                v
+                                                 |
+                                                 v
 +-------------------------------------------------------------------------------------------------+
 |                                    CENTRAL GATEWAY API                                          |
 |                                        (Port 8000)                                              |
 |                                                                                                 |
 |         - Reverse Proxy Routing                    - WebSocket Telemetry Broadcasting           |
-|         - Incident Dispatch Hub                    - Circuit Breaking & Heuristic Fallbacks     |
+|         - Regional Crime Rate Aggregation          - Circuit Breaking & Heuristic Fallbacks     |
 +-------------------------------------------------------------------------------------------------+
           |                           |                           |                       |
      HTTP Internal               HTTP Internal               HTTP Internal           HTTP Internal
           |                           |                           |                       |
           v                           v                           v                       v
 +-------------------+       +-------------------+       +-------------------+   +-----------------+
-| CRIME PREDICTION  |       | SURVEILLANCE RECON|       | STREAM INGESTION  |   | ONTOLOGY AGENT  |
-|  SERVICE (:8001)  |       |  SERVICE (:8002)  |       |  SERVICE (:8003)  |   | SERVICE (:8004) |
+| CRIME PREDICTION  |       | INTELLIGENCE &    |       | STREAM & NEWS     |   | ONTOLOGY AGENT  |
+|  SERVICE (:8001)  |       |  HITL (:8002)     |       | INGESTION (:8003) |   | SERVICE (:8004) |
 |                   |       |                   |       |                   |   |                 |
-| - GradientBoosting|       | - Optical Reticle |       | - Kafka/Redpanda  |   | - NetworkX Multi|
-| - RandomForest Reg|       | - 128-d Cosine Sim|       | - Redis Streams   |   |   DiGraph Engine|
-| - Hotspot Clusters|       | - 468-pt 3D Mesh  |       | - CAD GeoJSON     |   | - Local LLM     |
-| - Self-Retraining |       | - HITL Audit Queue|       | - Batch Importer  |   |   Investigator  |
+| - Elman RNN Model |       | - OSINT Vector &  |       | - Auto RSS Scraper|   | - NetworkX Multi|
+| - GradientBoosting|       |   Text Matcher    |       | - Web URL Scraper |   |   DiGraph Engine|
+| - RandomForest Reg|       | - 3D Threat Mesh  |       | - Text NLP Parser |   | - Local LLM     |
+| - Text Classifier |       | - HITL Audit Queue|       | - Kafka / Redis   |   |   Investigator  |
 +-------------------+       +-------------------+       +-------------------+   +-----------------+
           |                           |                           |                       |
           +---------------------------+---------------------------+-----------------------+
@@ -204,7 +207,7 @@ Azure-RealTime-Crime-Predictive-Analytics-System/
                       |               OPEN SOURCE STORAGE & BROKERS           |
                       |  - Redpanda Message Broker (Port 9092)                |
                       |  - Redis Cache & Streams (Port 6379)                  |
-                      |  - Local Deterministic JSON & Parquet Vector Stores   |
+                      |  - Local Deterministic JSON & NumPy Weight Stores     |
                       +-------------------------------------------------------+
 ```
 
@@ -218,28 +221,32 @@ sequenceDiagram
     actor Operator as Command Operator
     participant UI as Tactical Dashboard (:3000)
     participant GW as Gateway API (:8000)
-    participant Ingest as Stream Ingestion (:8003)
-    participant Pred as Crime Prediction (:8001)
-    participant Recon as Surveillance Recon (:8002)
+    participant Ingest as News & Stream Ingestion (:8003)
+    participant Pred as Crime Prediction & RNN (:8001)
+    participant Intel as Intelligence & HITL (:8002)
     participant Agent as Ontology Agent (:8004)
 
-    Note over Ingest: Step 1: Ingestion of Emergency Dispatch
-    Ingest->>GW: Dispatched Incident Payload (Sector-01, Armed Robbery)
-    GW->>Pred: Compute Real-Time Severity Score
-    Pred-->>GW: Severity Score: 92 (Critical) | Threat Tier: Critical
+    Note over Ingest: Step 1: Autonomous News Scraping & Text Extraction
+    Operator->>UI: Trigger Auto RSS / Web URL / Text Scraper
+    UI->>GW: POST /api/v1/news/scrape
+    GW->>Ingest: Scrape & Extract Crime Type, Region & Entities
+    Ingest-->>UI: Structured News Intelligence Cards
+    Operator->>UI: Click [INGEST TO MAP]
+    UI->>GW: POST /api/v1/incidents
+    GW->>Pred: Score Severity & Update Regional History
+    Pred-->>GW: Severity Score & Tier
     GW->>UI: Broadcast NEW_INCIDENT_ALERT (WebSocket)
-    UI-->>Operator: Pulse Red Incident Beacon on Tactical Map
 
-    Note over Recon: Step 2: CCTV Target Acquisition & Biometric Match
-    Recon->>Recon: Extract 128-d Embedding from Surveillance Frame
-    Recon->>Recon: Search Intelligence Database (Cosine Similarity)
-    Recon-->>GW: Match Found: Marcus Vance (POI-8821), Confidence 94.2%
-    GW->>UI: Render Green Target Reticle & Verified Dossier HUD
+    Note over Pred: Step 2: Regional Crime Rates & RNN Future Forecast
+    Operator->>UI: Switch Map to [RNN FUTURE FORECAST] Mode
+    UI->>GW: GET /api/v1/predictions/regions/forecast
+    GW->>Pred: Run Elman RNN Multi-Step Sequence Inference
+    Pred-->>UI: Predicted Future Regional Rates & Trend Deltas
 
-    Note over Operator: Step 3: Human-in-the-Loop Audit
-    Operator->>UI: Review CCTV Frame vs Enrolled POI Record
+    Note over Intel: Step 3: Human-in-the-Loop Audit
+    Operator->>UI: Review Flagged Intelligence Record
     UI->>GW: Commit Audit Decision: [APPROVE_MATCH]
-    GW->>Recon: Record Decision into Immutable Audit Trail
+    GW->>Intel: Record Decision into Immutable Audit Trail
 
     Note over Agent: Step 4: Autonomous AI Investigation
     Operator->>UI: Click [EXECUTE AUTONOMOUS INVESTIGATION]
@@ -281,9 +288,9 @@ docker-compose up --build
 Open your browser and navigate to:
 - **Tactical Dashboard**: `http://localhost:3000`
 - **Central API Gateway Swagger UI**: `http://localhost:8000/docs`
-- **Prediction Microservice**: `http://localhost:8001/docs`
-- **Surveillance Recon Microservice**: `http://localhost:8002/docs`
-- **Stream Ingestion Microservice**: `http://localhost:8003/docs`
+- **Prediction & RNN Microservice**: `http://localhost:8001/docs`
+- **Intelligence & HITL Microservice**: `http://localhost:8002/docs`
+- **News Scraper & Stream Ingestion Microservice**: `http://localhost:8003/docs`
 - **Ontology Agent Microservice**: `http://localhost:8004/docs`
 
 To stop the system, press `CTRL + C` or execute:
@@ -295,9 +302,9 @@ docker-compose down
 <details>
 <summary><b>Click to Expand / Collapse: Running Microservices Individually with uv (For Developers)</b></summary>
 
-If you want to run microservices locally without Docker, use Astral `uv` for ultra-fast dependency management:
+If you want to run microservices locally without Docker, use Astral `uv`:
 
-### Terminal 1: Start Crime Prediction Microservice (Port 8001)
+### Terminal 1: Start Crime Prediction & RNN Service (Port 8001)
 ```bash
 cd services/crime-prediction-service
 uv venv
@@ -305,15 +312,15 @@ uv pip install -r pyproject.toml
 python -m uvicorn src.main:app --host 0.0.0.0 --port 8001 --reload
 ```
 
-### Terminal 2: Start Surveillance Reconnaissance Microservice (Port 8002)
+### Terminal 2: Start Intelligence & HITL Service (Port 8002)
 ```bash
-cd services/surveillance-recon-service
+cd services/intelligence-hitl-service
 uv venv
 uv pip install -r pyproject.toml
 python -m uvicorn src.main:app --host 0.0.0.0 --port 8002 --reload
 ```
 
-### Terminal 3: Start Stream Ingestion Microservice (Port 8003)
+### Terminal 3: Start News Scraper & Stream Ingestion Service (Port 8003)
 ```bash
 cd services/stream-ingestion-service
 uv venv
@@ -321,7 +328,7 @@ uv pip install -r pyproject.toml
 python -m uvicorn src.main:app --host 0.0.0.0 --port 8003 --reload
 ```
 
-### Terminal 4: Start Ontology Agent Microservice (Port 8004)
+### Terminal 4: Start Ontology Agent Service (Port 8004)
 ```bash
 cd services/ontology-agent-service
 uv venv
@@ -355,70 +362,58 @@ Open `http://localhost:3000` in any web browser.
 <details>
 <summary><b>Click to Expand / Collapse: Feature Walkthrough</b></summary>
 
-### 1. Tactical Grid Map View
-- High-contrast dark cartography displaying all active municipal sectors.
-- Real-time incident pins dynamically sized and colored by severity rating.
-- Animated vector connection arcs showing command routing between operational hubs and patrol units.
-- Interactive incident card filter and immediate camera refocusing.
-- Live Test Ingestion Simulator for firing custom incidents and monitoring immediate severity predictions.
+### 1. Multi-Mode Regional Crime Map
+- **Live Incidents Mode**: High-contrast dark cartography plotting reported and scraped incidents sized/colored by severity tier.
+- **Current Crime Rates Mode**: Regional circles summarizing incident density, daily rate per 10k, and mean severity per urban sector.
+- **RNN Future Forecast Mode**: Displays multi-step future crime rates predicted by the Elman RNN (with selectable `RNN`, `Hybrid`, and `Moving Avg` models and `7/14/30-day` horizons).
+- Interactive sidebar filtering, fly-to-region navigation, and a dispatch simulator.
 
-### 2. CCTV Surveillance Reconnaissance Matrix
-- Directly models operational tactical street surveillance feeds matching high-angle reconnaissance imagery.
-- Top telemetry bar with live UTC clock, sensor status `[REC] LIVE`, camera designation `CAM-SEC-01-04`, and resolution.
-- Target tracking reticle with green corner brackets and animated vertical scanning beams.
-- Linked profile HUD card displaying verified subject photograph, classification, tracking designation `1V\9w2`, and technical traits.
-- Telemetry stats panel showing verified social footprint (GitHub, LinkedIn, X, Telegram) and zero null values.
-- Direct `[VERIFY]` trigger opening the Human-in-the-Loop review modal.
+### 2. Autonomous News & Text Intelligence Scraper
+- **Auto RSS News Scraper**: Fetches live public-safety and crime news feeds from the internet with custom topic queries.
+- **Target Site URL Scraper**: Scrapes arbitrary news articles or police-blotter web pages and extracts crime type, region, severity, and weapon indicators.
+- **Raw Text / Blotter NLP Mode**: Parses pasted text reports or dispatch blotter lines in real time.
+- **OSINT Threat Actor Dossiers**: Displays enrolled threat actor records, social footprints, and region correlations, with one-click map ingestion.
 
-### 3. 3D Facial Mesh Reconstruction View
-- WebGL Three.js interactive 3D cranial landmark wireframe with 468 vertices.
-- Anthropometric distance calculations including Interpupillary Distance (IPD) in millimeters and Facial Symmetry Score.
-- Real-time rotation sliders for pitch (X-axis), yaw (Y-axis), and roll (Z-axis).
-- `[SAVE 3D PROFILE TO DATABASE]` button persisting reconstructed topology coordinates.
+### 3. 3D Threat Topology Reconstruction View
+- WebGL Three.js interactive 3D regional risk terrain and entity network constellation.
+- Real-time rotation sliders for pitch, yaw, and roll alongside centrality, risk density, and dispersion metrics.
+- `[SAVE 3D TOPOLOGY TO DATABASE]` persists topology profiles to `data/intelligence/3d_topology_profiles.json`.
 
 ### 4. Human-In-The-Loop (HITL) Verification Console
-- Dedicated queue displaying unverified or critical suspect detections.
-- Side-by-side verification station comparing live CCTV crop with enrolled intelligence records.
-- Action directives: `[APPROVE MATCH]`, `[REJECT FALSE POSITIVE]`, and `[ESCALATE ALERT]`.
-- Operator notes input field with committed decision logging to preserve an immutable audit trail.
+- Dedicated queue displaying flagged OSINT matches and critical intelligence detections.
+- Accessible native modal audit dialog with `[APPROVE MATCH]`, `[REJECT FALSE POSITIVE]`, and `[ESCALATE ALERT]` actions and immutable audit logging.
 
 ### 5. Autonomous AI Agent Investigation Console
 - Select any enrolled person of interest and active urban sector.
-- Initiates multi-hop knowledge graph traversal to extract relational triples (associated syndicates, previous incidents, camera feeds).
-- Prompts local LLM (such as Gemma, Llama, or DeepSeek via `http://10.210.8.63:8080/v1` or local deterministic fallback).
-- Outputs executive threat summaries and concrete tactical response recommendations.
+- Initiates multi-hop knowledge graph traversal and prompts local LLM endpoints (`http://10.210.8.63:8080/v1` or deterministic heuristic fallback).
 
-### 6. Real-Time Stream Connectors Monitor
-- Live health and throughput dashboard monitoring Apache Kafka / Redpanda, Redis Streams, RTSP feeds, and CAD GeoJSON dispatches.
+### 6. Real-Time Data Stream Connectors Monitor
+- Live status dashboard monitoring the Autonomous Web & RSS News Scraper, Kafka/Redpanda, Redis Streams, and CAD GeoJSON dispatches.
 </details>
 
 ---
 
 ## Running Automated Tests
 
-All microservices include isolated test suites validating inference logic, biometric similarity search, graph traversal, and API gateway routing.
-
-Run tests using Astral `uv`:
-
 ```bash
-# Run complete test suite across all services
-uv run --with pytest --with scikit-learn --with networkx --with fastapi --with httpx --with pydantic --with joblib pytest tests/
+uv run --with pytest --with scikit-learn --with networkx --with fastapi --with httpx --with pydantic --with joblib --with numpy --with python-dotenv pytest tests/
 ```
 
 Individual test files:
-- `tests/unit/test_prediction.py`: Tests ML training, continuous severity scoring, and hotspot clustering.
-- `tests/unit/test_surveillance.py`: Tests 128-d cosine vector matching, 3D mesh landmark projection, and HITL lifecycle.
+- `tests/unit/test_prediction.py`: Tests ML severity training, text NLP classification, hotspot clustering, and RNN future crime-rate forecasting.
+- `tests/unit/test_scraper.py`: Tests RSS XML parsing, web URL HTML extraction, and raw text crime extraction.
+- `tests/unit/test_intelligence.py`: Tests OSINT vector/text matching, 3D threat topology profiling, and HITL audit lifecycle.
 - `tests/unit/test_ontology.py`: Tests NetworkX multi-hop knowledge graph queries.
-- `tests/integration/test_gateway.py`: Tests reverse proxy routing, endpoint responses, and active target lists.
+- `tests/integration/test_gateway.py`: Tests API gateway endpoints, regional rates, RNN forecast proxy, news scrape fallback, and intelligence endpoints.
 
 ---
 
 ## Zero Null Values Guarantee
 
 All seed datasets located in `data/` are strictly validated to contain zero null values:
-- `data/crime_records/crime_settlement_data.json`: 250 realistic incident reports with verified coordinates, severity scores, weapon types, and responding units.
-- `data/intelligence/persons_of_interest.json`: Complete suspect dossiers including full names, aliases, normalized 128-d vectors, social profile links, and criminal histories.
-- `data/intelligence/3d_facial_profiles.json`: Full 3D coordinate vertices, depth confidence metrics, and facial symmetry scores.
+- `data/crime_records/crime_settlement_data.json`: Municipal incident reports across 30 sequential days with verified coordinates, severity scores, source channels, and text summaries.
+- `data/intelligence/persons_of_interest.json`: Complete OSINT dossiers including full names, aliases, normalized 128-d embeddings, social links, and criminal histories.
+- `data/intelligence/3d_topology_profiles.json`: 3D spatial risk terrain and entity-network topology vertices.
 - `data/ontology/urban_crime_ontology.json`: Formal classes, properties, and relational knowledge triples.
 
 To regenerate fresh synthetic seeds at any time:
@@ -432,7 +427,7 @@ python scripts/generate_seeds.py
 
 1. Maintain documentation integrity: Never use emojis in documentation or codebase comments.
 2. Keep codebases modular: Every microservice must preserve its own `pyproject.toml` and Dockerfile.
-3. Preserve the Human-in-the-Loop requirement: High-consequence biometric actions must retain manual audit gates.
+3. Preserve the Human-in-the-Loop requirement: High-consequence intelligence actions must retain manual audit gates.
 
 ---
 
