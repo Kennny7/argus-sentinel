@@ -41,18 +41,19 @@ services:
       - GATEWAY_PORT=8000
       - GATEWAY_HOST=0.0.0.0
       - PREDICTION_SERVICE_URL=http://crime-prediction:8001
-      - SURVEILLANCE_SERVICE_URL=http://surveillance-recon:8002
+      - INTELLIGENCE_SERVICE_URL=http://intelligence-hitl:8002
       - INGESTION_SERVICE_URL=http://stream-ingestion:8003
       - ONTOLOGY_SERVICE_URL=http://ontology-agent:8004
     volumes:
       - ./data:/app/data
     depends_on:
       - crime-prediction
-      - surveillance-recon
+      - intelligence-hitl
+      - stream-ingestion
       - ontology-agent
     restart: unless-stopped
 
-  # Machine Learning Severity & Hotspot Prediction
+  # Machine Learning Severity, Text NLP & RNN Crime Rate Forecasting
   crime-prediction:
     build:
       context: ./services/crime-prediction-service
@@ -66,22 +67,21 @@ services:
       - ./data:/app/data
     restart: unless-stopped
 
-  # CCTV Target Tracking, Biometric Matching & 3D Mesh
-  surveillance-recon:
+  # OSINT Entity Matching, 3D Threat Topology & HITL Verification
+  intelligence-hitl:
     build:
-      context: ./services/surveillance-recon-service
+      context: ./services/intelligence-hitl-service
       dockerfile: Dockerfile
-    container_name: argus-surveillance
+    container_name: argus-intelligence
     ports:
       - "8002:8002"
     environment:
-      - SURVEILLANCE_PORT=8002
+      - INTELLIGENCE_PORT=8002
     volumes:
       - ./data:/app/data
-      - ./assets:/app/assets
     restart: unless-stopped
 
-  # Multi-Protocol Stream Ingestion Gateway
+  # Autonomous News Scraper & Multi-Protocol Ingestion Gateway
   stream-ingestion:
     build:
       context: ./services/stream-ingestion-service
@@ -93,6 +93,8 @@ services:
       - INGESTION_PORT=8003
       - KAFKA_BOOTSTRAP_SERVERS=redpanda:29092
       - REDIS_URL=redis://redis:6379/0
+    volumes:
+      - ./data:/app/data
     depends_on:
       - redpanda
       - redis
@@ -114,7 +116,7 @@ services:
       - ./data:/app/data
     restart: unless-stopped
 
-  # Tactical Dashboard Web UI
+  # Regional Command Center Web UI
   tactical-dashboard:
     build:
       context: ./services/tactical-dashboard
