@@ -36,21 +36,21 @@
 
   <!-- Brand Typography -->
   <text x="320" y="115" font-family="'Segoe UI', 'Roboto', 'Arial', sans-serif" font-weight="900" font-size="58" letter-spacing="8" fill="url(#textGrad)">ARGUS SENTINEL</text>
-  <text x="325" y="160" font-family="'Courier New', monospace" font-weight="600" font-size="20" letter-spacing="4" fill="#00e5ff">AUTONOMOUS RECONNAISSANCE &amp; PREDICTIVE CRIME GRID</text>
-  <text x="325" y="200" font-family="'Segoe UI', 'Arial', sans-serif" font-weight="400" font-size="16" letter-spacing="2" fill="#88a0bf">100% Free &amp; Open-Source Microservices Architecture | Docker | uv | PyTorch | FastAPI</text>
+  <text x="325" y="160" font-family="'Courier New', monospace" font-weight="600" font-size="20" letter-spacing="4" fill="#00e5ff">REGIONAL CRIME INTELLIGENCE &amp; RNN FORECASTING</text>
+  <text x="325" y="200" font-family="'Segoe UI', 'Arial', sans-serif" font-weight="400" font-size="16" letter-spacing="2" fill="#88a0bf">100% Free &amp; Open-Source Microservices | Web News Scraper | RNN | FastAPI</text>
 
   <!-- Status HUD Badges -->
-  <rect x="325" y="225" width="130" height="28" rx="4" fill="#0f2233" stroke="#00ff9d" stroke-width="1"/>
-  <text x="340" y="244" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#00ff9d">[REC] ACTIVE</text>
+  <rect x="325" y="225" width="145" height="28" rx="4" fill="#0f2233" stroke="#00ff9d" stroke-width="1"/>
+  <text x="338" y="244" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#00ff9d">SCRAPER: LIVE</text>
 
-  <rect x="470" y="225" width="165" height="28" rx="4" fill="#0f2233" stroke="#00e5ff" stroke-width="1"/>
-  <text x="483" y="244" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#00e5ff">GRID: DEFCON 2</text>
+  <rect x="485" y="225" width="165" height="28" rx="4" fill="#0f2233" stroke="#00e5ff" stroke-width="1"/>
+  <text x="498" y="244" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#00e5ff">GRID: DEFCON 2</text>
 
-  <rect x="650" y="225" width="185" height="28" rx="4" fill="#0f2233" stroke="#70a6ff" stroke-width="1"/>
-  <text x="663" y="244" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#70a6ff">3D RECON: ONLINE</text>
+  <rect x="665" y="225" width="185" height="28" rx="4" fill="#0f2233" stroke="#70a6ff" stroke-width="1"/>
+  <text x="678" y="244" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#70a6ff">RNN ENGINE: ON</text>
 
-  <rect x="850" y="225" width="185" height="28" rx="4" fill="#0f2233" stroke="#00ff9d" stroke-width="1"/>
-  <text x="863" y="244" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#00ff9d">HITL: ENGAGED</text>
+  <rect x="865" y="225" width="185" height="28" rx="4" fill="#0f2233" stroke="#00ff9d" stroke-width="1"/>
+  <text x="878" y="244" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#00ff9d">HITL: ENGAGED</text>
 
   <!-- Border Frame -->
   <rect x="1" y="1" width="1198" height="298" fill="none" stroke="#00e5ff" stroke-width="1.5" stroke-opacity="0.3"/>
