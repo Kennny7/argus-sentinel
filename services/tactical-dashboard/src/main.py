@@ -24,7 +24,7 @@ app.add_middleware(
 
 app.mount("/static", StaticFiles(directory=str(PUBLIC_DIR)), name="static")
 
-# Mount assets directory for surveillance images and branding
+# Mount assets directory for platform branding
 ASSETS_DIR = Path(__file__).resolve().parents[3] / "assets"
 if ASSETS_DIR.exists():
     app.mount("/assets", StaticFiles(directory=str(ASSETS_DIR)), name="assets")
