@@ -4,33 +4,32 @@ Architectural specifications, extension patterns, data structures, and contribut
 
 ## 1. System Design Principles
 
-- **Zero Cloud-Vendor Lock-In**: Replaces proprietary Azure ML, Databricks, and Event Hubs with standard open-source equivalents (FastAPI, scikit-learn, Redpanda, Redis Streams, Three.js).
+- **Zero Cloud-Vendor Lock-In**: Built entirely with open-source components (FastAPI, scikit-learn, NumPy RNN, httpx/BeautifulSoup, Redpanda, Redis Streams, Leaflet, Three.js).
 - **Loose Coupling via Microservices**: Every business capability resides in an isolated directory with its own `pyproject.toml`, Dockerfile, tests, and documentation.
 - **Data Integrity Guarantee**: Zero null values across municipal datasets and intelligence dossiers.
-- **Human Governance by Design**: Autonomous AI features (biometric matching, LLM investigations) feed into an audited Human-in-the-Loop (HITL) pipeline.
+- **Human Governance by Design**: Automated classifications and OSINT entity matches feed into an audited Human-in-the-Loop (HITL) pipeline.
 
 ## 2. Global Repository Layout
 
 ```text
-Azure-RealTime-Crime-Predictive-Analytics-System/
+argus-sentinel/
 ├── .env.example
 ├── .gitignore
 ├── docker-compose.yml
 ├── LICENSE.md
 ├── README.md
 ├── assets/
-│   ├── branding/
-│   │   ├── argus_banner.svg
-│   │   └── argus_icon.svg
-│   └── surveillance/
-│       ├── cctv_target_lock_sample1.jpeg
-│       └── cctv_target_lock_sample2.jpeg
+│   └── branding/
+│       ├── argus_banner.svg
+│       └── argus_icon.svg
 ├── data/
 │   ├── crime_records/
 │   │   └── crime_settlement_data.json
 │   ├── intelligence/
-│   │   ├── 3d_facial_profiles.json
+│   │   ├── 3d_topology_profiles.json
 │   │   └── persons_of_interest.json
+│   ├── news_cache/
+│   │   └── scraped_news_seed.json
 │   └── ontology/
 │       └── urban_crime_ontology.json
 ├── docs/
@@ -44,9 +43,9 @@ Azure-RealTime-Crime-Predictive-Analytics-System/
 └── services/
     ├── crime-prediction-service/
     ├── gateway-api/
+    ├── intelligence-hitl-service/
     ├── ontology-agent-service/
     ├── stream-ingestion-service/
-    ├── surveillance-recon-service/
     └── tactical-dashboard/
 ```
 
@@ -55,32 +54,33 @@ Azure-RealTime-Crime-Predictive-Analytics-System/
 ```mermaid
 flowchart TD
     Client[Tactical Web UI :3000] -->|HTTP / WS| Gateway[Gateway API :8000]
-    
-    Gateway -->|Internal HTTP| PredSvc[Crime Prediction :8001]
-    Gateway -->|Internal HTTP| ReconSvc[Surveillance Recon :8002]
-    Gateway -->|Internal HTTP| IngestSvc[Stream Ingestion :8003]
+
+    Gateway -->|Internal HTTP| PredSvc[Crime Prediction & RNN :8001]
+    Gateway -->|Internal HTTP| IntelSvc[Intelligence & HITL :8002]
+    Gateway -->|Internal HTTP| IngestSvc[News Scraper & Streams :8003]
     Gateway -->|Internal HTTP| OntoSvc[Ontology Agent :8004]
-    
+
     IngestSvc -->|Publish| Redpanda[(Redpanda / Kafka :9092)]
     IngestSvc -->|Publish| RedisStore[(Redis :6379)]
-    
+
     OntoSvc -->|HTTP REST| LLMHost[Local LLM Host :8080]
 ```
 
 <details>
 <summary>Click to Expand Extension and Implementation Recipes</summary>
 
-### How to Add a New Machine Learning Model
+### How to Add a New Crime Forecasting or NLP Model
 
-1. Navigate to `services/crime-prediction-service/src/model_trainer.py`.
-2. Implement your training logic using scikit-learn, XGBoost, or PyTorch.
-3. Serialize artifacts to the `artifacts/` folder with `joblib` or ONNX.
-4. Expose the prediction logic via `services/crime-prediction-service/src/main.py`.
+1. Navigate to `services/crime-prediction-service/src/`.
+2. Extend `rnn_forecaster.py`, `text_classifier.py`, or `model_trainer.py`.
+3. Serialize weights to `artifacts/` via `joblib` or NumPy `.npz`.
+4. Expose endpoints via `services/crime-prediction-service/src/main.py` and proxy them in `services/gateway-api/src/main.py`.
 
-### How to Add a New Surveillance Video Feed
+### How to Add a New News Scraping Source
 
-1. Open `services/gateway-api/src/main.py` and register the camera in the `get_cameras()` endpoint with ID, geographic sector, and RTSP stream URI.
-2. In `data/intelligence/persons_of_interest.json`, ensure target subjects have appropriate `last_observed_camera` associations.
+1. Open `services/stream-ingestion-service/src/connectors/news_scraper.py`.
+2. Add your RSS/Atom feed URL or site parser rule to `DEFAULT_FEEDS`.
+3. Extracted articles are automatically normalized with crime type, regional sector, and severity score.
 
 ### How to Extend Knowledge Graph Ontology
 
@@ -91,18 +91,8 @@ flowchart TD
 
 ## 4. Testing Standards
 
-Every microservice includes automated unit and integration tests. Run tests across all services using `pytest`:
+Run the full automated suite from the repository root using `uv`:
 
 ```bash
-# Gateway API Tests
-cd services/gateway-api
-uv run pytest
-
-# Prediction Service Tests
-cd ../crime-prediction-service
-uv run pytest
-
-# Surveillance Service Tests
-cd ../surveillance-recon-service
-uv run pytest
+uv run --with pytest --with scikit-learn --with networkx --with fastapi --with httpx --with pydantic --with joblib --with numpy --with python-dotenv pytest tests/
 ```
